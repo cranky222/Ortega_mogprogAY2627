@@ -2,4 +2,4 @@
 ### INF247
 ### 2024-1008708
 
-laboratory 0: Lorem Ipsum
+laboratory 2: Lorem Ipsum
